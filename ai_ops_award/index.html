@@ -39,11 +39,15 @@ html{scroll-behavior:smooth}
 .judge-name{margin:0;font-size:21px;font-weight:900;line-height:1.4}
 .judge-org{margin:4px 0 0;font-size:14px;font-weight:700;color:#4B5563;line-height:1.6}
 .judge-bio{margin:0;font-size:14.5px;color:#374151}
+.host{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px;border-top:1px solid #D1D5DB;padding-top:32px}
+.host .judge-bio{grid-column:span 2}
 .bar{display:none}
 @media (max-width:820px){
 .judges{grid-template-columns:1fr;gap:0}
 .judge{grid-template-columns:104px minmax(0,1fr);align-items:center;gap:14px 18px;padding:24px 0;border-top:1px solid #D1D5DB}
 .judge-bio{grid-column:1/-1}
+.host{grid-template-columns:1fr;padding-top:24px}
+.host .judge-bio{grid-column:auto}
 }
 @media (max-width:640px){
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#FFFFFF;border-top:1px solid #D1D5DB;transition:transform .2s}
@@ -238,6 +242,10 @@ footer{padding-bottom:72px}
           <div><h3 class="judge-name">近日発表</h3></div>
         </li>
     </ul>
+    <div class="host">
+      <div><p style="margin: 0 0 4px; font-size: 14px; font-weight: 700; color: #B8400F">司会</p><h3 class="judge-name">伴野 智樹</h3><p class="judge-org"><span class="k">一般社団法人MA</span> <span class="k">理事</span></p></div>
+      <p class="judge-bio">開発コンテスト「Mashup Awards」の事務局長を、2016年までの5年間務める。現在は、後継の「ヒーローズ・リーグ」を開催する一般社団法人MAの理事として、アイデアソンやハッカソン、開発コンテストを企画・運営。フリーランスとしても、アイデアを出すワークショップを中心に、さまざまな企業の事業開発や組織の課題解決に取り組む。以前はリクルートホールディングスで、サービス開発やオープンイノベーションを担当。</p>
+    </div>
   </section>
 
   <section id="program" style="background: #0B0E14; color: #FFFFFF">
